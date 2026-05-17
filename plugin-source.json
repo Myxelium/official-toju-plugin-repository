@@ -10,7 +10,7 @@
       "scope": "server",
       "author": "MetoYou Plugin Developer",
       "image": "https://raw.githubusercontent.com/Myxelium/toju-plugin-poll/refs/heads/master/icon.svg",
-      "install": "https://raw.githubusercontent.com/Myxelium/toju-plugin-poll/refs/heads/master/plugin-source.json",
+      "install": "https://raw.githubusercontent.com/Myxelium/toju-plugin-poll/refs/heads/master/toju-plugin.json",
       "readme": "https://raw.githubusercontent.com/Myxelium/toju-plugin-poll/refs/heads/master/README.md",
       "github": "https://github.com/Myxelium/toju-plugin-poll"
     }
