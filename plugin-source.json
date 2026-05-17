@@ -1,0 +1,18 @@
+{
+  "title": "Official Toju Plugin Sources",
+  "description": "Plugin source manifest for MetoYou server plugins.",
+  "plugins": [
+    {
+      "id": "metoyou.polls-wheel",
+      "title": "Polls & Wheel of Destiny",
+      "description": "Advanced polls and spinning wheel with real-time sync.",
+      "version": "2.7.0",
+      "scope": "server",
+      "author": "MetoYou Plugin Developer",
+      "image": "https://raw.githubusercontent.com/Myxelium/toju-plugin-poll/refs/heads/master/icon.svg",
+      "install": "https://raw.githubusercontent.com/Myxelium/toju-plugin-poll/refs/heads/master/plugin-source.json",
+      "readme": "https://raw.githubusercontent.com/Myxelium/toju-plugin-poll/refs/heads/master/README.md",
+      "github": "https://github.com/Myxelium/toju-plugin-poll"
+    }
+  ]
+}
