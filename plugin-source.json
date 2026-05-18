@@ -21,7 +21,7 @@
       "version": "1.0.3",
       "scope": "server",
       "author": "MetoYou Plugin Developer",
-      "image": "https://raw.githubusercontent.com/Myxelium/Toju-DiscordImport-Plugin/refs/heads/master/logo.png",
+      "image": "https://raw.githubusercontent.com/Myxelium/Toju-DiscordImport-Plugin/refs/heads/master/icon.png",
       "install": "https://raw.githubusercontent.com/Myxelium/Toju-DiscordImport-Plugin/refs/heads/master/toju-plugin.json",
       "readme": "https://raw.githubusercontent.com/Myxelium/Toju-DiscordImport-Plugin/refs/heads/master/README.md"
     }
