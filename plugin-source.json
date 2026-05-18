@@ -13,6 +13,17 @@
       "install": "https://raw.githubusercontent.com/Myxelium/toju-plugin-poll/refs/heads/master/toju-plugin.json",
       "readme": "https://raw.githubusercontent.com/Myxelium/toju-plugin-poll/refs/heads/master/README.md",
       "github": "https://github.com/Myxelium/toju-plugin-poll"
+    },
+    {
+      "id": "metoyou.discord-import",
+      "title": "Discord Import",
+      "description": "Imports Discord server text channels, historical messages, media attachments, server icon, and user mappings into the current Toju server.",
+      "version": "1.0.3",
+      "scope": "server",
+      "author": "MetoYou Plugin Developer",
+      "image": "https://raw.githubusercontent.com/Myxelium/Toju-DiscordImport-Plugin/refs/heads/master/logo.png",
+      "install": "https://raw.githubusercontent.com/Myxelium/Toju-DiscordImport-Plugin/refs/heads/master/toju-plugin.json",
+      "readme": "https://raw.githubusercontent.com/Myxelium/Toju-DiscordImport-Plugin/refs/heads/master/README.md"
     }
   ]
 }
