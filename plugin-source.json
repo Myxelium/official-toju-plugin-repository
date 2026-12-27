@@ -24,6 +24,18 @@
       "image": "https://raw.githubusercontent.com/Myxelium/Toju-DiscordImport-Plugin/refs/heads/master/icon.png",
       "install": "https://raw.githubusercontent.com/Myxelium/Toju-DiscordImport-Plugin/refs/heads/master/toju-plugin.json",
       "readme": "https://raw.githubusercontent.com/Myxelium/Toju-DiscordImport-Plugin/refs/heads/master/README.md"
+    },
+    {
+      "id": "toju.soundboard",
+      "title": "Soundboard",
+      "description": "A peer-to-peer soundboard for voice channels: server sounds, personal sounds on every server and entrance sounds, with no slots to buy.",
+      "version": "0.2.0",
+      "scope": "server",
+      "author": "Myxelium",
+      "image": "https://raw.githubusercontent.com/Myxelium/toju-soundboard/refs/heads/main/icon.svg",
+      "install": "https://raw.githubusercontent.com/Myxelium/toju-soundboard/refs/heads/main/toju-plugin.json",
+      "readme": "https://raw.githubusercontent.com/Myxelium/toju-soundboard/refs/heads/main/README.md",
+      "github": "https://github.com/Myxelium/toju-soundboard"
     }
   ]
 }
